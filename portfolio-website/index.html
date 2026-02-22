@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yixuan Zhu - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <svg width="40" height="40" viewBox="0 0 100 100">
+                    <path d="M 20 80 L 50 20 L 80 80 L 65 80 L 65 50 L 35 50 L 35 80 Z" fill="currentColor"/>
+                </svg>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#works">WORKS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Yixuan Zhu</h1>
+            <p class="hero-subtitle">Time · Performance · Image</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/profile.jpg" alt="Yixuan Zhu Profile Photo" class="profile-photo">
+                </div>
+                <div class="about-text">
+                    <h2>About</h2>
+                    <p class="intro-text">Hello, I'm Abby. I'm a graphic designer. Welcome to my website and portfolio!</p>
+                    <p>I am a creative practitioner exploring the intersections of time, performance, and image-making. My work spans across various media including video, installation, and digital design.</p>
+                    <p>Through my practice, I investigate themes of visibility, empathy, and human connection, seeking to make the invisible visible through thoughtful and intentional creative work.</p>
+                    <div class="contact-info">
+                        <p><strong>Email:</strong> yz2c21@soton.ac.uk</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" class="works-section">
+        <div class="container">
+            <h2 class="section-title">Works</h2>
+            
+            <!-- Semester Navigation -->
+            <div class="semester-nav">
+                <button class="semester-btn active" data-semester="semester1">Semester 1</button>
+                <button class="semester-btn" data-semester="semester2">Semester 2</button>
+                <button class="semester-btn" data-semester="r3">R³</button>
+            </div>
+
+            <!-- Semester 1 Projects -->
+            <div class="semester-content active" id="semester1">
+                <h3 class="semester-heading">Collect, Discover, Understand</h3>
+                
+                <div class="project-grid">
+                    <div class="project-card" data-doc="r3/RRR01Manifesto2526.pdf" data-title="Manifestos - Design Principles">
+                        <div class="project-image">
+                            <div class="placeholder-img">01</div>
+                        </div>
+                        <h4>Manifestos</h4>
+                        <p>Research into Conditional Design through the work of Luna Maurer, Edo Paulus, Jonathan Puckey, and Roel Wouters. Created a personal manifesto with 10 design principles, drawing inspiration from Sol LeWitt, John Cage, and Yoko Ono's "Grapefruit".</p>
+                    </div>
+
+                    <div class="project-card" data-doc="r3/RRR02Affordance2526.pdf" data-title="Affordance Study">
+                        <div class="project-image">
+                            <div class="placeholder-img">02</div>
+                        </div>
+                        <h4>Affordance</h4>
+                        <p>Exploring affordance vs accessibility through Donald Norman's research and IxDF principles. Case study analysis of Apple's ecosystem (iOS, iPadOS, macOS) examining signifiers and user interaction design.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="documents/letter-to-son.html" data-title="Letter to My Son">
+                        <div class="project-image">
+                            <div class="placeholder-img">03</div>
+                        </div>
+                        <h4>Letter to My Son</h4>
+                        <p>A 40-year time capsule inspired by a 1966 letter published in The Atlantic Monthly. Exploring predictions about technology, society, and human connection - examining what came true (remote work, multimedia learning, gender equality) and what didn't (environment, interpersonal relationships).</p>
+                    </div>
+
+                    <div class="project-card" data-doc="r3/RRR04Prototyping2526.pdf" data-title="Prototyping Exploration">
+                        <div class="project-image">
+                            <div class="placeholder-img">04</div>
+                        </div>
+                        <h4>Prototyping</h4>
+                        <p>Three-part exploration: handmade sketchbook quick sketches, digital drawing and website building tools, and code experimentation (HTML, C++, JS, Java). Investigating how format, templates, and code help build and reflect design ideas.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="documents/storytelling-video.html" data-title="Storytelling Video">
+                        <div class="project-image">
+                            <div class="placeholder-img">05</div>
+                        </div>
+                        <h4>Storytelling Video</h4>
+                        <p>Documentary journey from Birmingham to Windermere capturing Lake District experiences: feeding swans at the lake, exploring the town, visiting historic sites, and sailing. Documenting both beautiful moments and challenges encountered along the way.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="r3/RRR06Empathy2526.pdf" data-title="Empathy in UX Design">
+                        <div class="project-image">
+                            <div class="placeholder-img">06</div>
+                        </div>
+                        <h4>Empathy</h4>
+                        <p>Investigating empathy in UX design: understanding user pain points, alleviating challenges through thoughtful design. Research methods include in-depth interviews, usability testing, and focus groups. Exploring workplace neurodiversity, ADHD considerations, and communicating across differences in politics, religion, and values.</p>
+                    </div>
+                </div>
+
+                <div class="logbook-section clickable-section" data-doc="documents/ppp-reflection.html" data-title="Semester 1 Logbook">
+                    <h4>Logbook (Notes / Images)</h4>
+                    <p class="logbook-note">Documented process, reflections, and visual research throughout Semester 1</p>
+                </div>
+
+                <div class="reflection-section clickable-section" data-doc="documents/ppp-reflection.html" data-title="PPP Reflection">
+                    <h4>PPP Reflection (1500 words)</h4>
+                    <p class="reflection-note">Critical reflection on personal, professional, and practice development</p>
+                </div>
+            </div>
+
+            <!-- Semester 2 Projects -->
+            <div class="semester-content" id="semester2">
+                <h3 class="semester-heading">Semester 2 Projects</h3>
+
+                <div class="project-grid">
+                    <div class="project-card" data-doc="project/p1 (1).pdf" data-title="Ghost in the Machine">
+                        <div class="project-image">
+                            <div class="placeholder-img">P1</div>
+                        </div>
+                        <h4>Ghost in the Machine</h4>
+                        <p>Exploring the relationship between technology and human presence in contemporary digital spaces. Investigating how our physical and virtual selves interact, merge, and diverge in an increasingly connected world.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="project/project2 (1).pdf" data-title="MITV - Making the Invisible Visible">
+                        <div class="project-image">
+                            <div class="placeholder-img">P2</div>
+                        </div>
+                        <h4>MITV - Making the Invisible Visible</h4>
+                        <p>A creative exploration revealing hidden narratives, overlooked experiences, and marginalized voices through visual storytelling. Using design to illuminate what often goes unseen in our daily lives and social structures.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="project/p3 a4 (1).pdf" data-title="A4 Story & The Quantitative Self">
+                        <div class="project-image">
+                            <div class="placeholder-img">P3</div>
+                        </div>
+                        <h4>A4 Story & The Quantitative Self</h4>
+                        <p>Data visualization project exploring personal metrics and self-tracking. Transforming everyday data into compelling visual narratives that reveal patterns in behavior, habits, and personal growth over time.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="project/p4 (1).pdf" data-title="Interactions with Non-Humans">
+                        <div class="project-image">
+                            <div class="placeholder-img">P4</div>
+                        </div>
+                        <h4>Interactions with Non-Humans</h4>
+                        <p>Video documentation examining our relationships with non-human entities including animals, plants, objects, and artificial intelligence. Exploring how these interactions shape our understanding of communication and connection.</p>
+                    </div>
+                </div>
+
+                <div class="final-project clickable-section" data-doc="project/CDU Reflection (1).pdf" data-title="CDU Reflection">
+                    <h4>CDU Reflection (1500 words)</h4>
+                    <p class="reflection-note">Comprehensive reflection on the Collect, Discover, Understand journey</p>
+                </div>
+            </div>
+
+            <!-- R³ Projects -->
+            <div class="semester-content" id="r3">
+                <h3 class="semester-heading">R³ - Research, Reflect, Respond</h3>
+
+                <div class="project-grid">
+                    <div class="project-card" data-doc="r3/RRR01Manifesto2526.pdf" data-title="Manifestos - Design Principles">
+                        <div class="project-image">
+                            <div class="placeholder-img">R³-01</div>
+                        </div>
+                        <h4>Manifestos</h4>
+                        <p>Research into Conditional Design through the work of Luna Maurer, Edo Paulus, Jonathan Puckey, and Roel Wouters. Created a personal manifesto with 10 design principles, drawing inspiration from Sol LeWitt, John Cage, and Yoko Ono's "Grapefruit".</p>
+                    </div>
+
+                    <div class="project-card" data-doc="r3/RRR02Affordance2526.pdf" data-title="Affordance Study">
+                        <div class="project-image">
+                            <div class="placeholder-img">R³-02</div>
+                        </div>
+                        <h4>Affordance</h4>
+                        <p>Exploring affordance vs accessibility through Donald Norman's research and IxDF principles. Case study analysis of Apple's ecosystem (iOS, iPadOS, macOS) examining signifiers and user interaction design.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="documents/letter-to-son.html" data-title="Letter to My Son">
+                        <div class="project-image">
+                            <div class="placeholder-img">R³-03</div>
+                        </div>
+                        <h4>Letter to My Son</h4>
+                        <p>A 40-year time capsule inspired by a 1966 letter published in The Atlantic Monthly. Exploring predictions about technology, society, and human connection - examining what came true (remote work, multimedia learning, gender equality) and what didn't (environment, interpersonal relationships).</p>
+                    </div>
+
+                    <div class="project-card" data-doc="r3/RRR04Prototyping2526.pdf" data-title="Prototyping Exploration">
+                        <div class="project-image">
+                            <div class="placeholder-img">R³-04</div>
+                        </div>
+                        <h4>Prototyping</h4>
+                        <p>Three-part exploration: handmade sketchbook quick sketches, digital drawing and website building tools, and code experimentation (HTML, C++, JS, Java). Investigating how format, templates, and code help build and reflect design ideas.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="r3/RRR05Storytelling2526.pdf" data-title="Storytelling Documentation">
+                        <div class="project-image">
+                            <div class="placeholder-img">R³-05</div>
+                        </div>
+                        <h4>Storytelling Video</h4>
+                        <p>Documentary journey from Birmingham to Windermere capturing Lake District experiences: feeding swans at the lake, exploring the town, visiting historic sites, and sailing. Documenting both beautiful moments and challenges encountered along the way.</p>
+                    </div>
+
+                    <div class="project-card" data-doc="r3/RRR06Empathy2526.pdf" data-title="Empathy in UX Design">
+                        <div class="project-image">
+                            <div class="placeholder-img">R³-06</div>
+                        </div>
+                        <h4>Empathy</h4>
+                        <p>Investigating empathy in UX design: understanding user pain points, alleviating challenges through thoughtful design. Research methods include in-depth interviews, usability testing, and focus groups. Exploring workplace neurodiversity, ADHD considerations, and communicating across differences in politics, religion, and values.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info-block">
+                    <h2>Contact</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h4>Name</h4>
+                            <p>Yixuan Zhu (Abby)</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Email</h4>
+                            <p><a href="mailto:yz2c21@soton.ac.uk">yz2c21@soton.ac.uk</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Location</h4>
+                            <p>Southampton, UK</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-illustration">
+                    <div class="cute-items">
+                        <span class="item">☕</span>
+                        <span class="item">🪞</span>
+                        <span class="item">🧸</span>
+                        <span class="item">🌸</span>
+                        <span class="item">🐕</span>
+                        <span class="item">🍰</span>
+                        <span class="item">✨</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Yixuan Zhu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Document Modal Viewer -->
+    <div id="documentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="documentTitle">Document</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <iframe id="documentFrame" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
